@@ -60,9 +60,11 @@ CREATE DATABASE library;
 
 Verify that the MYSQL server is listening of the port `3306` (default).
 
-### 3. Configure access credentials
+### 3. Configure SpringBoot application
 
-Create a file `application.properties` in directory `src/main/resources/` and copy-paste:
+Create a directory: `src/main/resorces`
+
+Inside that directory reate a file `application.properties` in directory `src/main/resources/` and copy-paste:
 ```properties
 # Database Configuration
 spring.application.name=library
@@ -77,7 +79,7 @@ spring.jpa.hibernate.ddl-auto=update
 server.port=8080
 ```
 
-**Attention**: `spring.datasource.username` and `spring.datasource.password`values must be redacted to access your 
+**Attention**: `spring.datasource.username` and `spring.datasource.password` values must be redacted to access your 
 MYSQL database
 
 ### 4. Start the application
